@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mira-ai-skill.pro"><b>Website</b></a> ·
+  <a href="https://mira-ai-skill.pro?source=gh"><b>Website</b></a> ·
   <a href="#install">Install</a> ·
   <a href="#what-you-can-ask">Examples</a> ·
   <a href="#faq">FAQ</a>
@@ -74,7 +74,7 @@ Claude and ChatGPT can't open TikTok, Instagram or YouTube links — they hit a 
 
 <h2 id="install">Install</h2>
 
-You need two parts: the **connector** (does the watching) and, optionally, the **skill** (tells the assistant when and how to use it). Your personal connector URL and key arrive on the setup page and by email after you [subscribe](https://mira-ai-skill.pro).
+You need two parts: the **connector** (does the watching) and, optionally, the **skill** (tells the assistant when and how to use it). Your personal connector URL and key arrive on the setup page and by email after you [subscribe](https://mira-ai-skill.pro?source=gh).
 
 ### Claude (claude.ai, Desktop, mobile)
 
@@ -142,17 +142,17 @@ Most public videos. Private, deleted or region-locked videos may not be availabl
 Yes — anything that speaks MCP can use the connector, and the skill follows the open Agent Skills format.
 
 **What happens to the videos I send?**
-Video files, transcripts and extracts are deleted from Mira's systems within 21 days. See the [Privacy Policy](https://mira-ai-skill.pro/privacy.html).
+Video files, transcripts and extracts are deleted from Mira's systems within 21 days. See the [Privacy Policy](https://mira-ai-skill.pro/privacy.html?source=gh).
 
 **Where can I keep videos I want to come back to?**
 In the [Mira app](https://apple.co/4mKOVle) for iPhone — it keeps saved videos sorted and searchable and pins places from videos on a map.
 
 **I lost my connector URL.**
-Get a new one at [mira-ai-skill.pro/recover](https://mira-ai-skill.pro/recover) with the email you subscribed with.
+Get a new one at [mira-ai-skill.pro/recover](https://mira-ai-skill.pro/recover?source=gh) with the email you subscribed with.
 
 ---
 
-Mira works with a Mira subscription — see [mira-ai-skill.pro](https://mira-ai-skill.pro).
-[Terms](https://mira-ai-skill.pro/terms.html) · [Privacy](https://mira-ai-skill.pro/privacy.html) · [Refunds & cancellation](https://mira-ai-skill.pro/refund.html) · Support: support@mira-ai-skill.pro
+Mira works with a Mira subscription — see [mira-ai-skill.pro](https://mira-ai-skill.pro?source=gh).
+[Terms](https://mira-ai-skill.pro/terms.html?source=gh) · [Privacy](https://mira-ai-skill.pro/privacy.html?source=gh) · [Refunds & cancellation](https://mira-ai-skill.pro/refund.html?source=gh) · Support: support@mira-ai-skill.pro
 
 Skill files in this repository are released under the [MIT License](LICENSE).
